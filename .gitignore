@@ -1,0 +1,21 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+SysInfo/
+Assets/AssetStore-*
+
+# IDE/OS
+.vs/
+.idea/
+.DS_Store
+*.csproj
+*.sln
+*.user
+*.userprefs
+*.swp
